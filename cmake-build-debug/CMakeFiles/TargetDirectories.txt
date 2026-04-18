@@ -1,0 +1,5 @@
+/Users/glebtrofimov/Downloads/MDNF-master/cmake-build-debug/CMakeFiles/MDNF_master.dir
+/Users/glebtrofimov/Downloads/MDNF-master/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/glebtrofimov/Downloads/MDNF-master/cmake-build-debug/CMakeFiles/rebuild_cache.dir
+/Users/glebtrofimov/Downloads/MDNF-master/cmake-build-debug/CMakeFiles/MDNF_master_autogen_timestamp_deps.dir
+/Users/glebtrofimov/Downloads/MDNF-master/cmake-build-debug/CMakeFiles/MDNF_master_autogen.dir

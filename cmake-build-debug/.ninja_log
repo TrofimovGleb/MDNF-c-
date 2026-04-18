@@ -1,0 +1,18 @@
+# ninja log v6
+1507	1653	1739351777458153898	MDNF_master	2a485f9f0a215f8c
+55	1507	1739351776005877641	CMakeFiles/MDNF_master.dir/mainwindow.cpp.o	bdd93c8f94a8a3c3
+383	1097	1739217800087893386	CMakeFiles/MDNF_master.dir/main.cpp.o	41d1c53642cef849
+8	55	1739351775958827414	/Users/glebtrofimov/Downloads/MDNF-master/cmake-build-debug/MDNF_master_autogen/mocs_compilation.cpp	a811057fe275cf7a
+8	55	1739351775958827414	MDNF_master_autogen/timestamp	a811057fe275cf7a
+383	1088	1739217800087685428	CMakeFiles/MDNF_master.dir/MDNF_master_autogen/mocs_compilation.cpp.o	d37630d96d2f5b3c
+8	55	1739351775958827414	/Users/glebtrofimov/Downloads/MDNF-master/cmake-build-debug/MDNF_master_autogen/timestamp	a811057fe275cf7a
+3	354	1767533109972243891	build.ninja	436d1b9760d93e81
+8	55	1739351775958827414	MDNF_master_autogen/mocs_compilation.cpp	a811057fe275cf7a
+6	508	1767533113786544000	MDNF_master_autogen/timestamp	a811057fe275cf7a
+6	508	1767533113786544000	MDNF_master_autogen/mocs_compilation.cpp	a811057fe275cf7a
+6	508	1767533113786544000	/Users/glebtrofimov/Downloads/MDNF-master/cmake-build-debug/MDNF_master_autogen/timestamp	a811057fe275cf7a
+6	508	1767533113786544000	/Users/glebtrofimov/Downloads/MDNF-master/cmake-build-debug/MDNF_master_autogen/mocs_compilation.cpp	a811057fe275cf7a
+508	1497	1767533113797277683	CMakeFiles/MDNF_master.dir/MDNF_master_autogen/mocs_compilation.cpp.o	d37630d96d2f5b3c
+509	1504	1767533113797608393	CMakeFiles/MDNF_master.dir/main.cpp.o	41d1c53642cef849
+509	2182	1767533113797759227	CMakeFiles/MDNF_master.dir/mainwindow.cpp.o	bdd93c8f94a8a3c3
+2182	2325	1767533115471261436	MDNF_master	f170c91dd5ab72c4
